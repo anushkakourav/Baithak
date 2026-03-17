@@ -1,0 +1,125 @@
+/* event-style.css */
+
+/* Same base styles as before */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  body {
+    font-family: Arial, sans-serif;
+    background: #f9f9f9;
+    color: #333;
+    line-height: 1.5;
+  }
+  
+  /* Header & Nav */
+  .site-header {
+    background: #4f46e5;
+    color: #fff;
+    padding: 1rem;
+    text-align: center;
+  }
+  .site-nav a {
+    color: #e0e0ff;
+    margin: 0 0.5rem;
+    text-decoration: none;
+  }
+  .site-nav a[aria-current="page"] {
+    text-decoration: underline;
+  }
+  
+  /* Form container */
+  .form-container {
+    background: #fff;
+    max-width: 480px;
+    margin: 2rem auto;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  }
+  .form-container h2 {
+    margin-bottom: 1rem;
+    text-align: center;
+  }
+  
+  /* Fieldsets */
+  fieldset {
+    border: none;
+    margin-bottom: 1rem;
+  }
+  label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 0.25rem;
+  }
+  input[type="text"],
+  input[type="datetime-local"],
+  textarea {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  input:focus,
+  textarea:focus {
+    outline: none;
+    border-color: #4f46e5;
+  }
+  
+  /* Help text */
+  .help-text {
+    display: block;
+    font-size: 0.85rem;
+    color: #666;
+    margin-top: 0.25rem;
+  }
+  
+  /* Submit button */
+  .btn-primary {
+    display: block;
+    width: 100%;
+    padding: 0.75rem;
+    background: #4f46e5;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+  }
+  .btn-primary:hover {
+    background: #4338ca;
+  }
+  
+  /* Footer */
+  .site-footer {
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+    color: #777;
+  }
+  
+  .event-card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+.btn-disabled {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  border-radius: 4px;
+  border: none;
+  background: #ccc;
+  color: #666;
+  cursor: not-allowed;
+}
+
+.participants-section ul {
+  list-style: none;
+  padding-left: 0;
+}
+.participants-section li {
+  padding: 4px 0;
+}

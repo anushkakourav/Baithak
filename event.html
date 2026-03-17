@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Baithak – Create Mushayara Event</title>
+  <link rel="stylesheet" href="css/event-style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Baithak</h1>
+    <nav class="site-nav">
+      <a href="index.html">Home</a>
+      <a href="event.html" aria-current="page">Create Event</a>
+      <a href="live.php">Live Mushayara</a> <!-- ✅ new link -->
+      <a href="backend/logout.php">Logout</a>
+    </nav>
+  </header>
+
+  <main class="form-container">
+    <section class="event-form">
+      <h2>Create a Mushayara Event</h2>
+      <form action="backend/create_event.php" method="POST" novalidate>
+        <fieldset>
+          <label for="title">Event Title</label>
+          <input type="text" id="title" name="title" maxlength="150" required>
+        </fieldset>
+
+        <fieldset>
+          <label for="description">Description</label>
+          <textarea id="description" name="description" rows="4" required></textarea>
+        </fieldset>
+
+        <fieldset>
+          <label for="event_date">Date &amp; Time</label>
+          <input type="datetime-local" id="event_date" name="date" required>
+        </fieldset>
+
+        <fieldset>
+          <label for="participants">Participants’ Emails</label>
+          <input type="text" id="participants" name="participants"
+                 placeholder="email1@example.com, email2@example.com" 
+                 pattern="^([^,\s]+@[^,\s]+\.[^,\s]+)(\s*,\s*[^,\s]+@[^,\s]+\.[^,\s]+)*$">
+          <small class="help-text">Separate multiple emails with commas</small>
+        </fieldset>
+
+        <fieldset>
+          <label for="zoom_link">Zoom Meeting Link</label>
+          <input type="url" id="zoom_link" name="zoom_link" placeholder="Paste Zoom meeting URL" required>
+        </fieldset>
+
+        <button type="submit" class="btn-primary">Create Event</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 Baithak. All rights reserved.</p>
+  </footer>
+</body>
+</html>

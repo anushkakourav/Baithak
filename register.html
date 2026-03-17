@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Baithak - Register</title>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h2>Register to Baithak</h2>
+  <form action="backend/register.php" method="POST">
+    <label>Name:</label>
+    <input type="text" name="name" required><br><br>
+
+    <label>Email:</label>
+    <input type="email" name="email" required><br><br>
+
+    <label>Password:</label>
+    <input type="password" name="password" required><br><br>
+
+    <label>Role:</label>
+    <select name="role">
+      <option value="Audience">Audience</option>
+      <option value="Participant">Participant</option>
+      <option value="Host">Host</option>
+    </select><br><br>
+
+    <button type="submit">Register</button>
+  </form>
+  <p>Already registered? <a href="index.html">Login here</a></p>
+</body>
+</html>

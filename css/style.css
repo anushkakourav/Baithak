@@ -1,0 +1,56 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 40px;
+    background-color: #f2f2f2;
+  }
+  
+  form {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 300px;
+    margin: auto;
+    box-shadow: 0 0 10px #ccc;
+  }
+  
+  h2 {
+    text-align: center;
+  }
+  
+  input, select, button {
+    width: 100%;
+    padding: 8px;
+    margin-top: 6px;
+  }
+  .logo-container {
+    text-align: center;
+    margin-top: 20px;
+  }
+  
+  .logo {
+    width: 200px;
+    height: auto;
+  }
+
+  .home-options {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.event-btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #6c63ff;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+.event-btn:hover {
+  background: #5146d1;
+}
+
+  
